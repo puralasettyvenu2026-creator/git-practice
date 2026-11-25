@@ -2,3 +2,4 @@
 
 Practice repository for Day 2 of the AWS Cloud & Application Deployment Training.
 See docs/ for deployment notes and the runbook.
+Default branch: main.
