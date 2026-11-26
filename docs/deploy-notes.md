@@ -6,3 +6,4 @@
 -Allowed cities: pune, mumbai, delhi
 - Health check path: /health
 - Health check path: /health
+- Allowed cities: pune, mumbai, delhi
